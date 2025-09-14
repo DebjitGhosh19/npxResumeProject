@@ -1,0 +1,50 @@
+{
+    "name": "DEBJIT GHOSH",
+    "email": "ghoshdebjit.2002@gmail.com",
+    "phone": "(+91) 7449705009",
+    "github": "https://github.com/DebjitGhosh19",
+    "linkedin": "debjit-ghosh-328005253",
+    "skills": {
+        "Frontend": [
+            "React.js",
+            "JavaScript (ES6+)",
+            "HTML5",
+            "CSS3",
+            "Tailwind CSS"
+        ],
+        "Backend": [
+            "Node.js",
+            "Express.js",
+            "REST API Development",
+            "JWT Authentication"
+        ],
+        "Database": [
+            "MongoDB",
+            "Mongoose"
+        ],
+        "Tools & Platforms": [
+            "Git",
+            "GitHub",
+            "Postman",
+            "Vercel/Netlify/Render"
+        ]
+    },
+    "education": {
+        "Diploma": {
+            "course": "Computer Science and Technology",
+            "CGPA": 8.9,
+            "duration": "2020-23"
+        },
+        "Bachelor's": {
+            "course": "Computer Science Engineering",
+            "duration": "2023-2026"
+        }
+    },
+    "projects": [
+        {
+            "name": "Personal Portfolio Website",
+            "link": "https://debjit-ghosh-portfolio.vercel.app/",
+            "description": "Showcasing MERN stack projects including e-commerce, blog, and chat applications with live demos and source code."
+        }
+    ]
+}

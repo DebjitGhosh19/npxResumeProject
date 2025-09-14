@@ -1,0 +1,23 @@
+{
+  "name": "@debjit-ghosh-328005253/resume",
+  "version": "1.0.1",
+  "description": "Resume of Debjit Ghosh — front-end developer (MERN, JS)",
+  "main": "index.js",
+  "files": [
+    "README.md",
+    "resume.json",
+    "bin"
+  ],
+  "bin": {
+    "resume": "bin/cli.js"
+  },
+  "keywords": [
+    "resume",
+    "cv",
+    "debjit",
+    "frontend",
+    "mern"
+  ],
+  "author": "Debjit Ghosh <ghoshdebjit@gmail.com>",
+  "license": "MIT"
+}
